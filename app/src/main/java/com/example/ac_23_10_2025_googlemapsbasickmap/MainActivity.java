@@ -34,12 +34,29 @@ public class MainActivity extends AppCompatActivity implements OnMapReadyCallbac
     @Override
     public void onMapReady(GoogleMap googleMap){
         myMap = googleMap;
-        LatLng santaCruz = new LatLng(-17.78629, -63.18117);
+        LatLng warnes = new LatLng(-17.606355951867755, -63.15267057432504);
 
-        myMap.moveCamera(CameraUpdateFactory.newLatLng(santaCruz));
-        MarkerOptions options = new MarkerOptions().position(santaCruz).title("Santa Cruz Puej");
-        options.icon(BitmapDescriptorFactory.defaultMarker(BitmapDescriptorFactory.HUE_ORANGE));
+        myMap.moveCamera(CameraUpdateFactory.newLatLng(warnes));
+        MarkerOptions options = new MarkerOptions().position(warnes).title("Mi casa");
+        options.icon(BitmapDescriptorFactory.defaultMarker(BitmapDescriptorFactory.HUE_AZURE));
         myMap.addMarker(options);
+
+
+        myMap = googleMap;
+        LatLng warnes2 = new LatLng(-17.603972716404453, -63.1347963207109);
+
+        myMap.moveCamera(CameraUpdateFactory.newLatLng(warnes2));
+        MarkerOptions options2 = new MarkerOptions().position(warnes2).title("Casa de mi tia");
+        options2.icon(BitmapDescriptorFactory.defaultMarker(BitmapDescriptorFactory.HUE_BLUE));
+        myMap.addMarker(options2);
+
+        myMap = googleMap;
+        LatLng warnes3 = new LatLng(-17.60709654949651, -63.15412655155808);
+
+        myMap.moveCamera(CameraUpdateFactory.newLatLng(warnes3));
+        MarkerOptions options3 = new MarkerOptions().position(warnes3).title("Colegio anterior");
+        options3.icon(BitmapDescriptorFactory.defaultMarker(BitmapDescriptorFactory.HUE_VIOLET));
+        myMap.addMarker(options3);
     }
 
     @Override
